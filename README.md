@@ -20,9 +20,10 @@ prompts/
 
 ### Actions
 
-| Prompt | Description |
-|--------|-------------|
-| [create-pr.md](actions/create-pr.md) | Create GitHub PR with smart title/description from commits + chat context |
+| Prompt                               | Description                                                                |
+|--------------------------------------|----------------------------------------------------------------------------|
+| [create-pr.md](actions/create-pr.md) | Create GitHub PR with smart title/description from commits + chat context  |
+| [clean-up.md](actions/clean-up.md)   | Organize and clean codebase for maximum human + AI editability             |
 
 ## Creating New Prompts
 
